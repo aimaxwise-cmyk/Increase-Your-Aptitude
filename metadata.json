@@ -1,0 +1,5 @@
+{
+  "name": "Aptitude Arena",
+  "description": "An asynchronous PvP quiz game where players challenge others in 'Brain Battles' to climb leaderboards and leagues. Test your skills in various aptitude categories and prove you're the best.",
+  "requestFramePermissions": []
+}
